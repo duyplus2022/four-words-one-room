@@ -1,7 +1,9 @@
-![](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50.svg)
-![](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/duyplus2022/four-words-one-room/rank.svg)
-![](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/duyplus2022/four-words-one-room/reward.svg)
+[![make.fun · u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/duyplus2022/four-words-one-room/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/duyplus2022/four-words-one-room/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 
 # We Skip That Valve Because It Leaks
 
-A Make.fun entry for "Four Words, One Room": a single line spoken in front of a manager and a fire inspector. Running `python3 main.py` writes the entry line to `entry.txt` in the directory set by `MAKEFUN_OUTPUT_DIR` (default `/output`).
+Entry for the make.fun bounty [Four Words, One Room](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50): a program/v1 entry that writes the line you said out loud to entry.txt.
+
+Run: `python3 main.py` (writes entry.txt into $MAKEFUN_OUTPUT_DIR, default /output).
